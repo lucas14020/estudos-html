@@ -1,0 +1,107 @@
+/* O asterisco (*) seleciona TODOS os elementos da página de uma vez */
+* {
+  margin: 0; /* Zera as margens externas padrão que o navegador coloca automaticamente */
+  padding: 0; /* Zera os espaçamentos internos padrão dos elementos */
+  box-sizing: border-box; /* Faz com que bordas e preenchimentos não aumentem o tamanho final das caixas */
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif; /* Define a fonte moderna e limpa para todos os textos */
+}
+
+/* Estiliza o fundo inteiro da tela */
+body {
+  background-color: #d7dadd; /* Pinta o fundo da tela inteira de cinza médio */
+  min-height: 100vh; /* Garante que o fundo ocupe 100% da altura da janela do navegador */
+  display: flex; /* Ativa o modo de alinhamento flexível (Flexbox) */
+  justify-content: center; /* Centraliza o cartão horizontalmente (esquerda/direita) no meio da tela */
+  align-items: center; /* Centraliza o cartão verticalmente (cima/baixo) no meio da tela */
+  padding: 20px; /* Cria uma margem de segurança de 20px nas bordas caso a tela seja muito pequena */
+}
+
+/* Estiliza o cartão branco principal */
+.card {
+  background-color: #f6f6f6; /* Pinta o fundo do cartão de branco gelo */
+  width: 100%; /* Faz o cartão tentar ocupar a largura disponível... */
+  max-width: 340px; /* ...mas trava a largura máxima em 340px para ele ficar estreito e vertical */
+  padding: 36px 28px; /* Cria um respiro interno: 36px em cima/baixo e 28px nas laterais */
+  border-radius: 14px; /* Arredonda os quatro cantos do cartão */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Cria uma sombra suave embaixo para dar efeito de profundidade */
+  text-align: center; /* Centraliza todos os textos e elementos dentro do cartão */
+}
+
+/* Estiliza a caixa do ícone verde */
+.avatar {
+  width: 76px; /* Define a largura da caixa do ícone */
+  height: 76px; /* Define a altura da caixa do ícone */
+  margin: 0 auto 18px; /* "auto" centraliza a caixa nas laterais e "18px" empurra o nome Lucas para baixo */
+  border-radius: 16px; /* Arredonda os cantos do quadrado do avatar */
+  overflow: hidden; /* Corta qualquer ponta do desenho que tente sair fora dos cantos arredondados */
+  display: flex; /* Ativa o alinhamento flexível dentro da caixa */
+  justify-content: center; /* Centraliza o desenho horizontalmente */
+  align-items: center; /* Centraliza o desenho verticalmente */
+}
+
+/* Estiliza o título "Lucas" */
+.card h1 {
+  font-size: 26px; /* Aumenta o tamanho da letra do nome */
+  font-weight: 800; /* Deixa a letra bem grossa (negrito) */
+  color: #0a2b1ed8; /* Muda a cor da letra para preto/chumbo bem escuro */
+  margin-bottom: 30px; /* Cria um espaço de 10px abaixo do nome antes da descrição */
+}
+
+/* Estiliza o texto "Estagiário de desenvolvimento..." */
+.subtitle {
+  font-size: 13px; /* Diminui o tamanho da letra da descrição */
+  color: #656d76; /* Muda a cor da letra para cinza médio (mais suave que o título) */
+  line-height: 1.45; /* Aumenta o espaço entre uma linha e outra para facilitar a leitura */
+  margin-bottom: 24px; /* Cria um espaço de 24px abaixo da descrição */
+  padding: 0 8px; /* Aperta um pouco as laterais do texto para quebrar a linha de forma elegante */
+}
+
+/* Estiliza o subtítulo "O que quero aprender" */
+.card h2 {
+  font-size: 14px; /* Define o tamanho da letra do subtítulo */
+  font-weight: 700; /* Deixa a letra em negrito */
+  color: #1f2328; /* Muda a cor da letra para preto/chumbo escuro */
+  margin-bottom: 12px; /* Cria um espaço de 12px antes de começar a lista */
+}
+
+/* Estiliza a lista com bolinhas */
+.skills-list {
+  list-style-type: disc; /* Garante que os marcadores sejam bolinhas pretas sólidas */
+  text-align: left; /* Alinha o texto dos itens à esquerda para as bolinhas ficarem retinhas */
+  display: block; /* Faz a lista ocupar uma linha inteira (impede que o botão suba para o lado dela) */
+  width: fit-content; /* Ajusta a largura da caixa exatamente ao tamanho do maior texto da lista */
+  margin: 0 auto 26px; /* Centraliza o bloco da lista no meio do cartão e dá 26px de espaço antes do botão */
+  padding-left: 18px; /* Dá espaço na esquerda para as bolinhas não ficarem cortadas fora da caixa */
+  font-size: 13px; /* Define o tamanho da letra dos itens */
+  color: #32383f; /* Muda a cor da letra para cinza bem escuro */
+  line-height: 1.65; /* Dá um espaçamento vertical confortável entre cada item da lista */
+}
+
+/* Estiliza o botão "Meu GitHub" */
+.btn-github {
+  display: inline-block; /* Faz o link se comportar como uma caixa de botão (aceitando altura e largura) */
+  background-color: #5b626a; /* Pinta o fundo do botão de cinza escuro */
+  color: #ffffff; /* Muda a cor da letra dentro do botão para branco */
+  text-decoration: none; /* Remove o sublinhado azul padrão de links */
+  font-size: 13px; /* Define o tamanho da letra do botão */
+  font-weight: 500; /* Deixa a letra levemente encorpada */
+  padding: 9px 18px; /* Cria o preenchimento interno do botão (9px cima/baixo, 18px lados) */
+  border-radius: 6px; /* Arredonda levemente os cantos do botão */
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease; /* Faz a troca de cor e o clique acontecerem de forma suave */
+}
+
+/* Efeito ativado apenas quando você passa o mouse por cima do botão */
+.btn-github:hover {
+  background-color: #464c53; /* Escurece o fundo do botão ao passar o mouse */
+}
+
+/* Efeito ativado no exato momento em que você clica no botão */
+.btn-github:active {
+  transform: scale(
+    0.98
+  ); /* Encolhe o botão em 2% para dar a sensação física de que ele foi apertado */
+}
