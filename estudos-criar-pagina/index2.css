@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #333333;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.cabecalho {
+  padding: 40px 20px 20px;
+}
+
+.foto-perfil {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #2563eb;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.cabecalho h1 {
+  color: #2563eb;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.cabecalho p {
+  color: #555555;
+  font-size: 14px;
+}
+
+.conteudo {
+  flex: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.secao {
+  margin-bottom: 40px;
+}
+
+.secao h2 {
+  font-size: 18px;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.secao > p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.grade-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.card h3 {
+  font-size: 15px;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+.rodape {
+  background-color: #374151;
+  color: #ffffff;
+  padding: 16px;
+  font-size: 13;
+  margin-top: 20px;
+}
+
+@media (max-width) {
+  .grade-cards {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,112 @@
+* {
+  /* Seleciona TODOS os elementos da página */
+  margin: 0; /* Remove as margens padrão que o navegador coloca */
+  padding: 0; /* Remove os espaçamentos internos padrão */
+  box-sizing: border-box; /* Faz bordas e paddings não aumentarem o tamanho das caixas */
+} /* Fecha a regra global */
+
+body {
+  /* Estiliza o fundo e a fonte geral da página */
+  font-family:
+    Arial, Helvetica, sans-serif; /* Define uma fonte limpa e sem serifa */
+  background-color: #f4f6f9; /* Cor de fundo cinza bem clarinho */
+  color: #333333; /* Cor padrão dos textos (cinza escuro) */
+  text-align: center; /* Centraliza todos os textos da página */
+  display: flex; /* Ativa o Flexbox para organizar a página em coluna */
+  flex-direction: column; /* Empilha topo, meio e rodapé um abaixo do outro */
+  min-height: 100vh; /* Garante que a página ocupe 100% da altura da tela */
+} /* Fecha o estilo do body */
+
+.cabecalho {
+  /* Estiliza a área de apresentação no topo */
+  padding: 40px 20px 20px; /* Espaço interno: 40px em cima, 20px lados, 20px embaixo */
+} /* Fecha o estilo do cabeçalho */
+
+.foto-perfil {
+  /* Estiliza a foto redonda do topo */
+  width: 100px; /* Largura da imagem */
+  height: 100px; /* Altura da imagem */
+  border-radius: 50%; /* Transforma o quadrado em um círculo perfeito */
+  border: 3px solid #2563eb; /* Borda azul de 3 pixels em volta da foto */
+  object-fit: cover; /* Evita que a foto fique esticada ou achatada */
+  margin-bottom: 15px; /* Espaço abaixo da foto antes do título */
+} /* Fecha o estilo da foto */
+
+.cabecalho h1 {
+  /* Estiliza o título "Olá, eu sou o Lucas" */
+  color: #2563eb; /* Cor azul vibrante */
+  font-size: 28px; /* Tamanho da letra */
+  margin-bottom: 8px; /* Espaço abaixo do título */
+} /* Fecha o estilo do h1 */
+
+.cabecalho p {
+  /* Estiliza o subtítulo abaixo do nome */
+  color: #555555; /* Cinza médio */
+  font-size: 14px; /* Tamanho da letra */
+} /* Fecha o estilo do parágrafo do cabeçalho */
+
+.conteudo {
+  /* Estiliza o bloco principal do meio */
+  flex: 1; /* Faz o meio crescer e empurrar o rodapé para o final da tela */
+  max-width: 800px; /* Limita a largura máxima para não ficar espalhado em telas grandes */
+  margin: 0 auto; /* Centraliza o bloco inteiro no meio da tela */
+  padding: 20px; /* Espaço interno nas laterais */
+} /* Fecha o estilo do conteúdo */
+
+.secao {
+  /* Estiliza cada bloco (Sobre mim, Habilidades, Projetos) */
+  margin-bottom: 40px; /* Espaço entre uma seção e a próxima */
+} /* Fecha o estilo da seção */
+
+.secao h2 {
+  /* Estiliza os subtítulos das seções */
+  font-size: 18px; /* Tamanho da letra */
+  color: #1f2937; /* Cinza quase preto */
+  margin-bottom: 16px; /* Espaço abaixo do subtítulo */
+} /* Fecha o estilo do h2 */
+
+.secao > p {
+  /* Estiliza o texto direto dentro da seção "Sobre mim" */
+  font-size: 14px; /* Tamanho da letra */
+  color: #4b5563; /* Cinza suave */
+} /* Fecha o estilo do parágrafo da seção */
+
+.grade-cards {
+  /* Container que alinha os cards lado a lado */
+  display: flex; /* Ativa o Flexbox para colocar itens na horizontal */
+  justify-content: center; /* Centraliza os cards no meio da linha */
+  gap: 20px; /* Cria um espaço de 20px entre um card e outro */
+  flex-wrap: wrap; /* Se a tela for pequena, joga o card para a linha de baixo */
+} /* Fecha o estilo da grade */
+
+.card {
+  /* Estiliza cada caixinha branca (HTML, CSS, Projetos, etc.) */
+  background-color: #ffffff; /* Fundo branco */
+  padding: 20px; /* Espaço interno para o texto não encostar na borda */
+  border-radius: 8px; /* Arredonda os cantos da caixinha */
+  width: 200px; /* Largura fixa de cada card */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); /* Sombra bem suave para dar relevo */
+} /* Fecha o estilo do card */
+
+.card h3 {
+  /* Estiliza o título dentro de cada card */
+  font-size: 15px; /* Tamanho da letra */
+  color: #1f2937; /* Cor escura */
+  margin-bottom: 8px; /* Espaço entre o título e a descrição */
+} /* Fecha o estilo do h3 */
+
+.card p {
+  /* Estiliza o texto pequeno dentro de cada card */
+  font-size: 13px; /* Tamanho da letra */
+  color: #6b7280; /* Cinza claro */
+  line-height: 1.4; /* Espaço entre as linhas do texto */
+} /* Fecha o estilo do parágrafo do card */
+
+.rodape {
+  /* Estiliza a barra escura no final da página */
+  background-color: #374151; /* Fundo cinza escuro */
+  color: #ffffff; /* Texto branco */
+  padding: 16px; /* Altura da barra do rodapé */
+  font-size: 13px; /* Tamanho da letra */
+  margin-top: 20px; /* Espaço acima do rodapé */
+} /* Fecha o estilo do rodapé */
